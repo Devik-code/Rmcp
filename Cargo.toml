@@ -1,0 +1,12 @@
+[package]
+name = "rmcp"
+version = "0.1.0"
+edition = "2021"
+authors = ["Victor Riquelme"]
+description = "MCP server implementation"
+
+[dependencies]
+# Agregar dependencias cuando las necesites, no antes
+
+[dev-dependencies]
+# Para testing cuando tengas algo que testear
